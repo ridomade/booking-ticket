@@ -1,0 +1,20 @@
+# Folder dependencies
+node_modules/
+
+# File konfigurasi environment (jangan commit API key, DB password, dll)
+.env
+
+# Log file
+*.log
+npm-debug.log*
+
+# Folder hasil build (jika build dilakukan)
+dist/
+build/
+
+# File OS (Mac, Windows)
+.DS_Store
+Thumbs.db
+
+# Folder editor
+.vscode/
